@@ -15,6 +15,7 @@ Profiler is a powerful OSINT (Open-Source Intelligence) platform built by [OSINT
 - 📰 **OSINT Updates** – The best free OSINT newsletter  
 - 🌐 **OSINTCon** – A free & upcoming virtual OSINT conference  
 - 📚 **OSINT Resources** – A curated directory of OSINT tools  
+- 🧰 **[OSINT Tools](https://osinttools.io)** – The best OSINT tools directory  
 - ⚒️ Many other impactful OSINT projects
 
 If you want to skip the read and jump straight into action, head over to 👉 [profiler.me](https://profiler.me)
